@@ -1,0 +1,60 @@
+#!/bin/bash
+# Quick Start: Location-Based Delivery Tracking
+
+echo "🚀 Location Tracking Setup Guide"
+echo "=================================="
+echo ""
+
+echo "Step 1: Apply Database Migration"
+echo "✓ File: supabase/migrations/20260117_update_user_addresses_with_location.sql"
+echo "✓ To apply: Open Supabase Dashboard -> SQL Editor -> Paste and execute the migration"
+echo ""
+
+echo "Step 2: Start Development Server"
+echo "✓ Run: npm run dev"
+echo ""
+
+echo "Step 3: Test the Features"
+echo "✓ Navigate to Cart page"
+echo "✓ Click '+ Add New Address'"
+echo "✓ Fill in address details:"
+echo "  - Full Name"
+echo "  - Phone Number"
+echo "  - House Number"
+echo "  - Street"
+echo "  - Area"
+echo "  - City, State"
+echo "  - Pincode"
+echo "  - Landmark (Optional)"
+echo "  - Address Type (Home/Work/Other)"
+echo "✓ Click 'Save Address'"
+echo "✓ Select the saved address - View delivery tracking!"
+echo ""
+
+echo "📍 Key Features:"
+echo "✓ Delivery address with full details"
+echo "✓ Real-time distance calculation (GPS)"
+echo "✓ Automatic ETA estimation"
+echo "✓ Google Maps integration"
+echo "✓ Direct phone contact"
+echo "✓ Landmark display"
+echo ""
+
+echo "📚 Documentation:"
+echo "✓ See: LOCATION_TRACKING_GUIDE.md for detailed information"
+echo "✓ See: SETUP_COMPLETE.md for implementation summary"
+echo ""
+
+echo "💡 Sample Addresses Available:"
+echo "✓ 20 pre-filled addresses with GPS coordinates"
+echo "✓ Across major Indian cities"
+echo "✓ Ready for testing location calculations"
+echo ""
+
+echo "🔧 For Real-time Delivery Tracking:"
+echo "✓ Integrate WebSocket or polling for delivery person location"
+echo "✓ Update deliveryPersonLocation in DeliveryTracking component"
+echo "✓ System will automatically calculate distance and ETA"
+echo ""
+
+echo "✅ Setup Complete!"
